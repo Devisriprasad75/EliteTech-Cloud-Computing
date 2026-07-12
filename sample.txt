@@ -1,0 +1,16 @@
+Cloud Storage Setup Task
+
+Name: Devi Sri Prasad Uddanti
+Internship Task: Cloud Storage Setup
+
+This is a sample text file uploaded to demonstrate cloud storage functionality.
+
+Task Objectives:
+1. Create a cloud storage folder.
+2. Upload sample files.
+3. Configure access permissions.
+4. Generate a shareable link.
+
+Status: Successfully Uploaded
+
+Date: 26 June 2026
